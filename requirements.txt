@@ -2,7 +2,7 @@ streamlit
 pandas
 numpy
 scikit-learn
-PyMuPDF
+PyMuPDF==1.27.1
 python-docx
 sentence-transformers
 transformers
