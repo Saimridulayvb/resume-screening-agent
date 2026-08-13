@@ -1,0 +1,18 @@
+Sneha Patel
+Email: sneha@example.com
+
+EDUCATION
+B.E. Computer Science
+ABC University
+2023
+
+SKILLS
+Python, SQL, Data Analysis, Git
+
+EXPERIENCE
+2023 - Present
+Data Analyst
+
+Performed data analysis using Python and SQL.
+Created reports and dashboards.
+Worked with data processing pipelines.

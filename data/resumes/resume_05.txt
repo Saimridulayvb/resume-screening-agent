@@ -1,0 +1,19 @@
+Rahul Verma
+Email: rahul@example.com
+
+EDUCATION
+B.Tech Computer Science
+DEF Institute
+2020
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, SQL, NLP, AWS, Git
+
+EXPERIENCE
+2020 - Present
+Senior Machine Learning Engineer
+
+Developed machine learning and deep learning models.
+Built NLP applications using Python.
+Worked with AWS cloud infrastructure.
+Designed data processing pipelines.

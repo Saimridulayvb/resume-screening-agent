@@ -1,0 +1,19 @@
+Divya Reddy
+Email: divya@example.com
+
+EDUCATION
+B.Tech Computer Science
+XYZ Institute
+2022
+
+SKILLS
+Python, Machine Learning, Deep Learning, SQL, PyTorch
+
+EXPERIENCE
+2022 - Present
+AI Developer
+
+Developed machine learning applications.
+Worked with Python and PyTorch.
+Built deep learning models.
+Worked with SQL databases.

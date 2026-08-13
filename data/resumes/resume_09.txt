@@ -1,0 +1,19 @@
+Karthik Rao
+Email: karthik@example.com
+
+EDUCATION
+B.Tech Computer Science
+UVW University
+2020
+
+SKILLS
+Python, Machine Learning, SQL, TensorFlow, AWS, Git, NLP
+
+EXPERIENCE
+2020 - Present
+Machine Learning Engineer
+
+Developed machine learning models.
+Worked with Python and TensorFlow.
+Built NLP applications.
+Deployed applications using AWS.

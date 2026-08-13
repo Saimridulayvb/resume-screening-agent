@@ -1,0 +1,18 @@
+Arjun Rao
+Email: arjun@example.com
+
+EDUCATION
+B.Tech in Computer Science Engineering
+XYZ University
+2021
+
+SKILLS
+Python, Machine Learning, Deep Learning, PyTorch, NLP, SQL
+
+EXPERIENCE
+2021 - Present
+ML Engineer
+
+Developed machine learning models using Python and PyTorch.
+Worked on natural language processing applications.
+Built deep learning pipelines.

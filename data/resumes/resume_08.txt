@@ -1,0 +1,18 @@
+Meera Nair
+Email: meera@example.com
+
+EDUCATION
+B.Tech Information Technology
+RST University
+2023
+
+SKILLS
+Python, SQL, Git, Data Analysis
+
+EXPERIENCE
+2023 - Present
+Data Analyst
+
+Performed data analysis using Python.
+Created SQL queries and reports.
+Worked with data processing pipelines.

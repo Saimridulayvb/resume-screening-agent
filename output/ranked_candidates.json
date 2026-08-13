@@ -1,0 +1,382 @@
+[
+    {
+        "candidate": {
+            "name": "Rahul Verma",
+            "email": "rahul@example.com",
+            "skills_text": "Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, SQL, NLP, AWS, Git",
+            "education": "B.Tech Computer Science\nDEF Institute\n2020",
+            "experience": "2020 - Present\nSenior Machine Learning Engineer\nDeveloped machine learning and deep learning models.\nBuilt NLP applications using Python.\nWorked with AWS cloud infrastructure.\nDesigned data processing pipelines."
+        },
+        "resume_file": "resume_05.txt",
+        "nlp_score": 67.5999984741211,
+        "skill_score": 75.0,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 78.29000091552734,
+        "matched_skills": [
+            "aws",
+            "deep learning",
+            "git",
+            "machine learning",
+            "natural language processing",
+            "python",
+            "pytorch",
+            "sql",
+            "tensorflow"
+        ],
+        "missing_skills": [
+            "cloud computing",
+            "computer vision",
+            "data analysis"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches several of the required technical skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: cloud computing, computer vision, data analysis."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Rahul Sharma",
+            "email": "rahul.sharma@example.com",
+            "skills_text": "Python\nMachine Learning\nDeep Learning\nSQL\nTensorFlow\nPyTorch\nNatural Language Processing\nComputer Vision\nGit\nAWS\nData Analysis",
+            "education": "B.Tech in Computer Science Engineering\nABC Institute of Technology\n2021",
+            "experience": "Machine Learning Engineer\nTech Solutions Pvt Ltd\n2022 - Present\n- Developed machine learning models using Python and TensorFlow.\n- Built NLP applications for text classification.\n- Worked with SQL databases and data processing pipelines.\n- Deployed machine learning applications using AWS.\n- Evaluated model performance and improved prediction accuracy."
+        },
+        "resume_file": "resume_01.txt",
+        "nlp_score": 49.939998626708984,
+        "skill_score": 91.67,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 77.05999755859375,
+        "matched_skills": [
+            "aws",
+            "computer vision",
+            "data analysis",
+            "deep learning",
+            "git",
+            "machine learning",
+            "natural language processing",
+            "python",
+            "pytorch",
+            "sql",
+            "tensorflow"
+        ],
+        "missing_skills": [
+            "cloud computing"
+        ],
+        "reasoning": [
+            "Low semantic similarity with the job description.",
+            "Matches most of the required technical skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: cloud computing."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Karthik Rao",
+            "email": "karthik@example.com",
+            "skills_text": "Python, Machine Learning, SQL, TensorFlow, AWS, Git, NLP",
+            "education": "B.Tech Computer Science\nUVW University\n2020",
+            "experience": "2020 - Present\nMachine Learning Engineer\nDeveloped machine learning models.\nWorked with Python and TensorFlow.\nBuilt NLP applications.\nDeployed applications using AWS."
+        },
+        "resume_file": "resume_09.txt",
+        "nlp_score": 68.98999786376953,
+        "skill_score": 58.33,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 73.01000213623047,
+        "matched_skills": [
+            "aws",
+            "git",
+            "machine learning",
+            "natural language processing",
+            "python",
+            "sql",
+            "tensorflow"
+        ],
+        "missing_skills": [
+            "cloud computing",
+            "computer vision",
+            "data analysis",
+            "deep learning",
+            "pytorch"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches several of the required technical skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: cloud computing, computer vision, data analysis, deep learning, pytorch."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Arjun Rao",
+            "email": "arjun@example.com",
+            "skills_text": "Python, Machine Learning, Deep Learning, PyTorch, NLP, SQL",
+            "education": "B.Tech in Computer Science Engineering\nXYZ University\n2021",
+            "experience": "2021 - Present\nML Engineer\nDeveloped machine learning models using Python and PyTorch.\nWorked on natural language processing applications.\nBuilt deep learning pipelines."
+        },
+        "resume_file": "resume_03.txt",
+        "nlp_score": 70.51000213623047,
+        "skill_score": 50.0,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 70.69999694824219,
+        "matched_skills": [
+            "deep learning",
+            "machine learning",
+            "natural language processing",
+            "python",
+            "pytorch",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "data analysis",
+            "git",
+            "tensorflow"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches several of the required technical skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, data analysis, git, tensorflow."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Ananya Singh",
+            "email": "ananya@example.com",
+            "skills_text": "Python, Machine Learning, SQL, NLP, Git",
+            "education": "B.Tech Computer Science\nPQR University\n2022",
+            "experience": "2022 - Present\nMachine Learning Engineer\nDeveloped machine learning models using Python.\nWorked with SQL databases.\nBuilt natural language processing applications."
+        },
+        "resume_file": "resume_06.txt",
+        "nlp_score": 64.5199966430664,
+        "skill_score": 41.67,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 65.38999938964844,
+        "matched_skills": [
+            "git",
+            "machine learning",
+            "natural language processing",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "data analysis",
+            "deep learning",
+            "pytorch",
+            "tensorflow"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, data analysis, deep learning, pytorch, tensorflow."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Priya Sharma",
+            "email": "priya@example.com",
+            "skills_text": "Python, Machine Learning, SQL, TensorFlow, Git",
+            "education": "B.Tech in Computer Science Engineering\nABC Institute of Technology\n2022",
+            "experience": "2022 - Present\nSoftware Engineer\nDeveloped machine learning applications using Python.\nWorked with SQL databases and data processing.\nBuilt predictive models using TensorFlow."
+        },
+        "resume_file": "resume_02.txt",
+        "nlp_score": 64.36000061035156,
+        "skill_score": 41.67,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 65.33000183105469,
+        "matched_skills": [
+            "git",
+            "machine learning",
+            "python",
+            "sql",
+            "tensorflow"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "data analysis",
+            "deep learning",
+            "natural language processing",
+            "pytorch"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, data analysis, deep learning, natural language processing, pytorch."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Divya Reddy",
+            "email": "divya@example.com",
+            "skills_text": "Python, Machine Learning, Deep Learning, SQL, PyTorch",
+            "education": "B.Tech Computer Science\nXYZ Institute\n2022",
+            "experience": "2022 - Present\nAI Developer\nDeveloped machine learning applications.\nWorked with Python and PyTorch.\nBuilt deep learning models.\nWorked with SQL databases."
+        },
+        "resume_file": "resume_10.txt",
+        "nlp_score": 59.59000015258789,
+        "skill_score": 41.67,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 63.41999816894531,
+        "matched_skills": [
+            "deep learning",
+            "machine learning",
+            "python",
+            "pytorch",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "data analysis",
+            "git",
+            "natural language processing",
+            "tensorflow"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, data analysis, git, natural language processing, tensorflow."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Vikram Kumar",
+            "email": "vikram@example.com",
+            "skills_text": "Python, Deep Learning, TensorFlow, PyTorch, Computer Vision",
+            "education": "B.E. Computer Science\nLMN Institute\n2021",
+            "experience": "2021 - Present\nAI Engineer\nBuilt deep learning models using TensorFlow and PyTorch.\nDeveloped computer vision applications.\nWorked on machine learning projects using Python."
+        },
+        "resume_file": "resume_07.txt",
+        "nlp_score": 58.779998779296875,
+        "skill_score": 41.67,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 63.099998474121094,
+        "matched_skills": [
+            "computer vision",
+            "deep learning",
+            "python",
+            "pytorch",
+            "tensorflow"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "data analysis",
+            "git",
+            "machine learning",
+            "natural language processing",
+            "sql"
+        ],
+        "reasoning": [
+            "Moderate semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, data analysis, git, machine learning, natural language processing, sql."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Sneha Patel",
+            "email": "sneha@example.com",
+            "skills_text": "Python, SQL, Data Analysis, Git",
+            "education": "B.E. Computer Science\nABC University\n2023",
+            "experience": "2023 - Present\nData Analyst\nPerformed data analysis using Python and SQL.\nCreated reports and dashboards.\nWorked with data processing pipelines."
+        },
+        "resume_file": "resume_04.txt",
+        "nlp_score": 47.77000045776367,
+        "skill_score": 33.33,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 55.77000045776367,
+        "matched_skills": [
+            "data analysis",
+            "git",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "deep learning",
+            "machine learning",
+            "natural language processing",
+            "pytorch",
+            "tensorflow"
+        ],
+        "reasoning": [
+            "Low semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, deep learning, machine learning, natural language processing, pytorch, tensorflow."
+        ]
+    },
+    {
+        "candidate": {
+            "name": "Meera Nair",
+            "email": "meera@example.com",
+            "skills_text": "Python, SQL, Git, Data Analysis",
+            "education": "B.Tech Information Technology\nRST University\n2023",
+            "experience": "2023 - Present\nData Analyst\nPerformed data analysis using Python.\nCreated SQL queries and reports.\nWorked with data processing pipelines."
+        },
+        "resume_file": "resume_08.txt",
+        "nlp_score": 43.880001068115234,
+        "skill_score": 33.33,
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "final_score": 54.220001220703125,
+        "matched_skills": [
+            "data analysis",
+            "git",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "cloud computing",
+            "computer vision",
+            "deep learning",
+            "machine learning",
+            "natural language processing",
+            "pytorch",
+            "tensorflow"
+        ],
+        "reasoning": [
+            "Low semantic similarity with the job description.",
+            "Matches only a limited number of required skills.",
+            "Meets or exceeds the required experience.",
+            "Meets the education requirement.",
+            "Missing skills: aws, cloud computing, computer vision, deep learning, machine learning, natural language processing, pytorch, tensorflow."
+        ]
+    }
+]

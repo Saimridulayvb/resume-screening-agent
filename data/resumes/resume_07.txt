@@ -1,0 +1,18 @@
+Vikram Kumar
+Email: vikram@example.com
+
+EDUCATION
+B.E. Computer Science
+LMN Institute
+2021
+
+SKILLS
+Python, Deep Learning, TensorFlow, PyTorch, Computer Vision
+
+EXPERIENCE
+2021 - Present
+AI Engineer
+
+Built deep learning models using TensorFlow and PyTorch.
+Developed computer vision applications.
+Worked on machine learning projects using Python.

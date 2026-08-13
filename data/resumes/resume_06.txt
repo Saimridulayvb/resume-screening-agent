@@ -1,0 +1,18 @@
+Ananya Singh
+Email: ananya@example.com
+
+EDUCATION
+B.Tech Computer Science
+PQR University
+2022
+
+SKILLS
+Python, Machine Learning, SQL, NLP, Git
+
+EXPERIENCE
+2022 - Present
+Machine Learning Engineer
+
+Developed machine learning models using Python.
+Worked with SQL databases.
+Built natural language processing applications.

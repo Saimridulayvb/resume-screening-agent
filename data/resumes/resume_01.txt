@@ -1,0 +1,42 @@
+Rahul Sharma
+
+Email: rahul.sharma@example.com
+
+EDUCATION
+
+B.Tech in Computer Science Engineering
+ABC Institute of Technology
+2021
+
+SKILLS
+
+Python
+Machine Learning
+Deep Learning
+SQL
+TensorFlow
+PyTorch
+Natural Language Processing
+Computer Vision
+Git
+AWS
+Data Analysis
+
+EXPERIENCE
+
+Machine Learning Engineer
+Tech Solutions Pvt Ltd
+2022 - Present
+
+- Developed machine learning models using Python and TensorFlow.
+- Built NLP applications for text classification.
+- Worked with SQL databases and data processing pipelines.
+- Deployed machine learning applications using AWS.
+- Evaluated model performance and improved prediction accuracy.
+
+PROJECTS
+
+Customer Sentiment Analysis using NLP
+
+- Developed an NLP model for sentiment classification.
+- Used Python, TensorFlow and natural language processing techniques.

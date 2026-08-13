@@ -1,0 +1,31 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer to join our team.
+
+Requirements:
+
+- Bachelor's degree in Computer Science, Artificial Intelligence,
+  Information Technology, or a related field.
+- Strong Python programming skills.
+- Knowledge of Machine Learning.
+- Experience with SQL.
+- Experience with TensorFlow or PyTorch.
+- Knowledge of Natural Language Processing.
+- At least 2 years of relevant experience.
+
+Preferred Skills:
+
+- AWS or cloud computing
+- Deep Learning
+- NLP
+- Computer Vision
+- Git
+- Data analysis
+
+Responsibilities:
+
+- Develop and maintain machine learning models.
+- Process and analyze datasets.
+- Build machine learning pipelines.
+- Evaluate model performance.
+- Collaborate with software engineers and data scientists.

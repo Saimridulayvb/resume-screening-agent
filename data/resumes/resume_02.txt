@@ -1,0 +1,18 @@
+Priya Sharma
+Email: priya@example.com
+
+EDUCATION
+B.Tech in Computer Science Engineering
+ABC Institute of Technology
+2022
+
+SKILLS
+Python, Machine Learning, SQL, TensorFlow, Git
+
+EXPERIENCE
+2022 - Present
+Software Engineer
+
+Developed machine learning applications using Python.
+Worked with SQL databases and data processing.
+Built predictive models using TensorFlow.
